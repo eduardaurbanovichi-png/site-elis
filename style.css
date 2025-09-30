@@ -1,0 +1,147 @@
+<style>
+/* Fundo geral */
+body {
+margin: 0;
+font-family: "Poppins", "Segoe UI", sans-serif;
+background: #f2ede7; /* bege médio */
+color: #4b3d33;
+line-height: 1.6;
+}
+/* Banner */
+.banner {
+height: 65vh;
+background: linear-gradient(rgba(242,237,231,0.7), rgba(242,237,231,0.7)),
+url('banner.jpg') center/cover no-repeat;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+color: #4b3d33;
+animation: fadeIn 2s ease-in-out;
+}
+.banner h1 {
+font-size: 3rem;
+margin: 0;
+font-weight: 500;
+letter-spacing: 1px;
+animation: slideDown 1.5s ease-in-out;
+}
+.banner p {
+font-size: 1.2rem;
+margin-top: 10px;
+font-style: italic;
+color: #7a6e63;
+animation: slideUp 1.5s ease-in-out;
+}
+/* Menu */
+nav {
+background: #f7f3ef;
+border-bottom: 1px solid #e0dcd6;
+display: flex;
+justify-content: center;
+gap: 40px;
+padding: 15px;
+position: sticky;
+
+top: 0;
+z-index: 1000;
+}
+nav a {
+color: #4b3d33;
+text-decoration: none;
+font-weight: 500;
+font-size: 1rem;
+position: relative;
+transition: color 0.3s;
+}
+nav a::after {
+content: "";
+position: absolute;
+width: 0;
+height: 2px;
+left: 0;
+bottom: -5px;
+background: #c0a884;
+transition: width 0.3s;
+}
+nav a:hover {
+color: #c0a884;
+}
+nav a:hover::after {
+width: 100%;
+}
+/* Conteúdo */
+main {
+padding: 50px 20px;
+max-width: 1000px;
+margin: auto;
+background: #f7f3ef; /* menos branco */
+border-radius: 8px;
+box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+h2 {
+color: #4b3d33;
+border-bottom: 1px solid #e0dcd6;
+padding-bottom: 5px;
+font-weight: 500;
+margin-bottom: 20px;
+
+}
+/* Procedimentos / Equipe */
+.procedimento, .membro {
+background: #f2ede7;
+padding: 20px;
+margin: 20px 0;
+border-left: 4px solid #c0a884;
+border-radius: 5px;
+}
+.procedimento h3, .membro h3 {
+margin-top: 0;
+color: #4b3d33;
+font-weight: 600;
+}
+/* Galeria de imagens */
+.galeria {
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+margin-top: 10px;
+}
+.galeria img {
+width: 48%;
+border-radius: 6px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+/* Valores */
+.aviso {
+margin-top: 20px;
+font-size: 0.9rem;
+color: #7a6e63;
+font-style: italic;
+}
+/* Footer */
+footer {
+background: #f7f3ef;
+border-top: 1px solid #e0dcd6;
+text-align: center;
+padding: 20px;
+margin-top: 50px;
+color: #7a6e63;
+font-size: 0.9rem;
+
+}
+/* Animações */
+@keyframes fadeIn {
+from {opacity: 0;}
+to {opacity: 1;}
+}
+@keyframes slideDown {
+from {transform: translateY(-40px); opacity: 0;}
+to {transform: translateY(0); opacity: 1;}
+}
+@keyframes slideUp {
+from {transform: translateY(40px); opacity: 0;}
+to {transform: translateY(0); opacity: 1;}
+}
+</style>
